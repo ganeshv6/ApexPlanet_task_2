@@ -1,4 +1,4 @@
-This project is a single-page web application built with HTML, CSS, and JavaScript, featuring a structured layout with four main sections: Home, About, Contact, and To-Do List.
+This project is a single-page web application built with HTML, CSS, and JavaScript, featuring a structured layout with four main sections: Home, About, Contact, and To-Do List.<br>
 It demonstrates DOM manipulation, form validation, and local storage integration in a beginner-friendly manner.
 
 * Features
